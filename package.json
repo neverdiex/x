@@ -2,6 +2,7 @@
   "name": "electron-app",
   "version": "1.0.0",
   "description": "Electron application",
+  "author": "Your Name",
   "main": "main.js",
   "homepage": "./",
   "scripts": {
