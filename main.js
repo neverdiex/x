@@ -19,12 +19,14 @@ function createWindow() {
     icon: path.join(__dirname, 'assets/icon.png')
   });
 
-  // Load the app URL
-  mainWindow.loadURL(URL);
-
-  // Open DevTools in development
-  if (isDev || process.argv.includes('--dev')) {
+  // Load the URL
+  if (isDev) {
+    // In development, load from localhost
+    mainWindow.loadURL('http://localhost:3000');
     mainWindow.webContents.openDevTools();
+  } else {
+    // In production, load the external URL
+    mainWindow.loadURL(URL);
   }
 
   mainWindow.on('closed', () => {
