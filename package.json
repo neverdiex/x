@@ -30,6 +30,7 @@
   "build": {
     "appId": "com.electron.app",
     "productName": "Electron App",
+    "electronMain": "main.js",
     "files": [
       "build/**/*",
       "node_modules/**/*",
