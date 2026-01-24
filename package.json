@@ -30,16 +30,12 @@
   "build": {
     "appId": "com.electron.app",
     "productName": "Electron App",
-    "main": "main.js",
     "files": [
       "build/**/*",
       "node_modules/**/*",
       "main.js",
       "preload.js"
     ],
-    "extraMetadata": {
-      "main": "main.js"
-    },
     "directories": {
       "buildResources": "assets",
       "output": "dist"
