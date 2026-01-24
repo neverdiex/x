@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+*.exe
+*.msi
+*.zip
+.env
+.DS_Store
+*.log
