@@ -14,7 +14,18 @@
     "electron-dev": "electron . --dev",
     "electron-build": "npm run build && electron-builder",
     "dist": "npm run build && electron-builder --publish never",
-    "dist:win": "npm run build && electron-builder --win --publish never"
+    "dist:win": "npm run build && electron-builder --win --publish never",
+    "test": "react-scripts test",
+    "test:coverage": "react-scripts test --coverage --watchAll=false"
+  },
+  "jest": {
+    "collectCoverageFrom": [
+      "src/**/*.{js,jsx}",
+      "!src/index.js",
+      "!src/setupTests.js",
+      "main.js",
+      "preload.js"
+    ]
   },
   "dependencies": {
     "react": "^18.2.0",
@@ -22,6 +33,10 @@
     "react-scripts": "5.0.1"
   },
   "devDependencies": {
+    "@testing-library/dom": "^9.3.4",
+    "@testing-library/jest-dom": "^6.4.2",
+    "@testing-library/react": "^14.2.1",
+    "@testing-library/user-event": "^14.5.2",
     "concurrently": "^7.6.0",
     "electron": "^27.0.0",
     "electron-builder": "^24.6.4",
