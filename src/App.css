@@ -1,23 +1,17 @@
-.App {
-  text-align: center;
-  background-color: #282c34;
-  min-height: 100vh;
+.App,
+.App-header {
+  background-color: var(--app-bg-color);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  font-size: var(--app-font-size);
+  color: var(--app-text-color);
 }
 
-.App-header {
-  background-color: #282c34;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.App {
+  text-align: center;
+  min-height: 100vh;
 }
 
 h1 {
